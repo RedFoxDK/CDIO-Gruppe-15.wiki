@@ -12,6 +12,10 @@ T2: run the command:
 
 `>> rosrun ardrone_atonomy ardrone_driver>`
 
+This command starts the ar_atonomy driver, which creates the library we will be using in our project.
+
 T3: run the command:
 
 `>> rusrun CDIO <node name>`
+
+This command starts the code we have built, and runs the node specified in the code.
