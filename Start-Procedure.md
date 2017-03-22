@@ -6,6 +6,8 @@ T1: run the command:
 
 `>> roscore`
 
+This command starts the Master Node, which provides name registration and lookup for the rest of the nodes in the ROS-Network. Having this node in the netwwork is the minimum requirement for communication between nodes, services, messages etc. in our system.
+
 T2: run the command:
 
 `>> rosrun ardrone_atonomy ardrone_driver>`
