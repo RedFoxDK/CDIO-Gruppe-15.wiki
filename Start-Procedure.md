@@ -6,7 +6,7 @@ You must open 3 seperate terminals.
 
 `>> roscore`
 
-This command starts the Master Node, which provides name registration and lookup for the rest of the nodes in the ROS-Network. Having this node in the netwwork is the minimum requirement for communication between nodes, services, messages etc. in our system.
+This command starts the Master Node, which provides name registration and lookup for the rest of the nodes in the ROS-Network. Having this node in the network is the minimum requirement for communication between nodes, services, messages etc. in our system.
 
 **T2:** run the command:
 
