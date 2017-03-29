@@ -5,7 +5,7 @@
 * Restart terminal
 * check with `echo $ROS_PACKAGE_PATH`
 * `cd` to Desktop
-* Write `roscreate_pkg CDIO`
+* Write `roscreate-pkg CDIO`
 * `cd CDIO`
 * clone from our git
 * Delete the "build" folder
